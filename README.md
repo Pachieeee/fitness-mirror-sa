@@ -11,6 +11,7 @@ This repository contains architecture documentation using the C4 Model, visualiz
 - `docs/`:
   - `fitness-mirror-sa.dsl`: Structurizr DSL defining the C4 Model (System Context, Container, Component levels).
   - `fitness-mirror-sa.puml`: PlantUML code for C4 Model diagrams (System Context, Container, Components).
+  - `user-stories.md`: User stories and acceptance criteria for platform features.
 
 ## Architecture Highlights
 - **Authors**: IoT Solution Development Team.
@@ -39,15 +40,14 @@ This repository contains architecture documentation using the C4 Model, visualiz
 2. Render diagrams for System Context, Container, and Components (Mobile App, IAM Service).
 3. Alternatively, use VS Code with the PlantUML extension and C4-PlantUML (https://github.com/plantuml-stdlib/C4-PlantUML).
 
+### User Stories
+1. Review `docs/user-stories.md` to understand platform requirements.
+2. Use the stories as a guide in software lifecycle, like development, testing, or stakeholder discussions.
+
 ## Rendering Tips
 - **Structurizr**: Clear browser cache (Ctrl+Shift+R) if parsing errors occur.
 - **PlantUML**: Ensure C4-PlantUML is included (via `!include` statements).
 - **Dependencies**: For local PlantUML rendering, install Java and Graphviz.
-
-## Contributing
-- Update `docs/fitness-mirror-sa.dsl` for architecture changes.
-- Regenerate `docs/fitness-mirror-sa.puml` using Structurizr’s PlantUML export or manual C4-PlantUML conversion.
-- Submit pull requests with clear change descriptions.
 
 ## License
 This project is licensed under the MIT License. See `LICENSE.md` for details.
